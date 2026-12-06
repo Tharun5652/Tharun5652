@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Tharun S — Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:2563EB&height=210&section=header&text=THARUN%20S&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20DevOps%20Enthusiast&descAlignY=62&descSize=17" />
+<img width="100%" alt="Tharun S — Engineering Portfolio" src="./assets/hero.svg" />
 
-**Building thoughtful digital experiences for real-world businesses.**
+**From concept to deployment — building digital experiences with purpose.**
+
+<img alt="Full-stack development, web engineering and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Responsive+Web+Experiences;DevOps+%26+Continuous+Learning" />
 
 ![Location](https://img.shields.io/badge/Bengaluru-India-2563EB?style=flat-square)
 ![Education](https://img.shields.io/badge/MCA-DevOps-0891B2?style=flat-square)
@@ -49,6 +51,8 @@ A selection of websites I have developed across retail, food, printing and techn
 
 ### 01 · PB Bakehouse
 
+<img src="./assets/project-1.svg" width="100%" alt="Project 1 portfolio card" />
+
 ![Sector](https://img.shields.io/badge/Food_%26_Beverage-92400E?style=flat-square)
 
 A digital storefront for a bakery business, focused on presenting its brand and offerings online.
@@ -60,6 +64,8 @@ A digital storefront for a bakery business, focused on presenting its brand and 
 <td width="50%" valign="top">
 
 ### 02 · Trion Code Solutions
+
+<img src="./assets/project-2.svg" width="100%" alt="Project 2 portfolio card" />
 
 ![Sector](https://img.shields.io/badge/Technology-164E63?style=flat-square)
 
@@ -75,6 +81,8 @@ A technology services website designed to communicate digital solutions and esta
 
 ### 03 · MINISO Jayanagar
 
+<img src="./assets/project-3.svg" width="100%" alt="Project 3 portfolio card" />
+
 ![Sector](https://img.shields.io/badge/Retail-B91C1C?style=flat-square)
 
 A digital retail experience connecting customers with product discovery, store information and availability enquiries.
@@ -86,6 +94,8 @@ A digital retail experience connecting customers with product discovery, store i
 <td width="50%" valign="top">
 
 ### 04 · AM Digital Prints
+
+<img src="./assets/project-4.svg" width="100%" alt="Project 4 portfolio card" />
 
 ![Sector](https://img.shields.io/badge/Printing_%26_Design-6D28D9?style=flat-square)
 
@@ -110,6 +120,15 @@ A business website for digital printing services, designed to present the brand 
 05  Deploy     → Publish and refine the digital experience
 ```
 
+## Engineering principles
+
+| Principle | What it means in my work |
+| :--- | :--- |
+| User-first design | Clear navigation, responsive layouts and thoughtful interaction |
+| Maintainability | Readable code, reusable components and practical documentation |
+| Performance | Efficient assets and a smooth browsing experience |
+| Reliable delivery | Version control, repeatable deployment and continuous improvement |
+
 ## Currently exploring
 
 - DevOps fundamentals and CI/CD workflows
@@ -119,7 +138,13 @@ A business website for digital printing services, designed to present the brand 
 
 ## GitHub activity
 
-[View my contributions and repositories on GitHub](https://github.com/Tharun5652)
+<div align="center">
+
+<a href="https://github.com/Tharun5652"><img alt="GitHub contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tharun5652&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=a5b4fc&amp;area=true&amp;hide_border=true" /></a>
+
+[View native GitHub contributions and repositories](https://github.com/Tharun5652)
+
+</div>
 
 ---
 
