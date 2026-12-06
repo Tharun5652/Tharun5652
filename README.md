@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Tharun S — Engineering Portfolio" src="./assets/hero.svg" />
+<img width="100%" alt="Tharun S — Engineering Portfolio" src="./assets/signature-motion.svg" />
 
 **From concept to deployment — building digital experiences with purpose.**
 
@@ -17,6 +17,8 @@
 ---
 
 ## About me
+
+> **My philosophy:** Great software should feel effortless to use and be thoughtful to build.
 
 I'm a full-stack developer and BCA graduate currently pursuing an MCA specialising in DevOps. My work focuses on building responsive, accessible and visually refined websites that solve practical business problems. I enjoy connecting frontend design with application logic and learning how to deliver software reliably.
 
@@ -112,6 +114,8 @@ A business website for digital printing services, designed to present the brand 
 
 ## Development approach
 
+<img src="./assets/lifecycle-motion.svg" width="100%" alt="Animated five-stage engineering lifecycle" />
+
 ```text
 01  Discover   → Understand business needs and user journeys
 02  Design     → Plan responsive layouts and intuitive interfaces
@@ -137,6 +141,10 @@ A business website for digital printing services, designed to present the brand 
 - Accessibility, performance and technical documentation
 
 ## GitHub activity
+
+<div align="center">
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Tharun5652&amp;theme=transparent&amp;hide_border=true&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakLabel=38BDF8" />
+</div>
 
 <div align="center">
 
