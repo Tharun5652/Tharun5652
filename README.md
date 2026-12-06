@@ -1,12 +1,14 @@
 <div align="center">
 
-# Tharun S
+<img width="100%" alt="Tharun S — Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:2563EB&height=210&section=header&text=THARUN%20S&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20DevOps%20Enthusiast&descAlignY=62&descSize=17" />
 
-**Full-Stack Developer · MCA (DevOps) · BCA Graduate**
+**Building thoughtful digital experiences for real-world businesses.**
 
-Building modern web experiences for real-world businesses.
+![Location](https://img.shields.io/badge/Bengaluru-India-2563EB?style=flat-square)
+![Education](https://img.shields.io/badge/MCA-DevOps-0891B2?style=flat-square)
+![Degree](https://img.shields.io/badge/BCA-Graduate-475569?style=flat-square)
 
-[GitHub](https://github.com/Tharun5652) · [Bengaluru, India](https://en.wikipedia.org/wiki/Bangalore)
+[About](#about-me) · [Engineering toolkit](#engineering-toolkit) · [Selected projects](#selected-projects) · [Development approach](#development-approach)
 
 </div>
 
@@ -14,46 +16,121 @@ Building modern web experiences for real-world businesses.
 
 ## About me
 
-I am a BCA graduate pursuing an MCA with a focus on DevOps. I build responsive websites and practical digital solutions, with an interest in clean interfaces, maintainable code and reliable deployment workflows.
+I'm a full-stack developer and BCA graduate currently pursuing an MCA specialising in DevOps. My work focuses on building responsive, accessible and visually refined websites that solve practical business problems. I enjoy connecting frontend design with application logic and learning how to deliver software reliably.
 
-## Technology stack
+```javascript
+const developer = {
+  name: "Tharun S",
+  location: "Bengaluru, India",
+  role: "Full-Stack Developer",
+  education: ["BCA", "MCA — DevOps (pursuing)"],
+  stack: ["React", "JavaScript", "HTML", "CSS", "Node.js"],
+  focus: ["Web Engineering", "UI/UX", "DevOps"],
+  mindset: "Build. Learn. Refine. Repeat."
+};
+```
 
-<div align="center">
+## Engineering toolkit
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-20232A?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-20232A?style=flat-square&logo=css3)
-![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat-square&logo=nodedotjs)
-![GitHub](https://img.shields.io/badge/GitHub-20232A?style=flat-square&logo=github)
-![Netlify](https://img.shields.io/badge/Netlify-20232A?style=flat-square&logo=netlify)
-![Vercel](https://img.shields.io/badge/Vercel-20232A?style=flat-square&logo=vercel)
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8) |
+| Backend | ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs) |
+| Version control | ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github) |
+| Deployment | ![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=flat-square&logo=netlify) ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel) |
 
-</div>
+## Selected projects
 
-## Selected work
+A selection of websites I have developed across retail, food, printing and technology services.
 
-| Project | Overview | Links |
-| :--- | :--- | :--- |
-| **PB Bakehouse** | Digital presence for a bakery business | [Live website](https://pbbakehouse.com/) · [Repository](https://github.com/Tharun5652/pbbakehouse.com) |
-| **Trion Code Solutions** | Technology and digital services website | [Live website](https://trioncodesolutions.tech/) · [Repository](https://github.com/Tharun5652/trioncodesolutions.com) |
-| **MINISO Jayanagar** | Retail product discovery and store information | [Live website](https://minisojayanagar.netlify.app/) · [Repository](https://github.com/Tharun5652/minisojayanagar.com) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Source uploads for PB Bakehouse and Trion Code Solutions are pending.
+### 01 · PB Bakehouse
 
-## Current focus
+![Sector](https://img.shields.io/badge/Food_%26_Beverage-92400E?style=flat-square)
 
-- Full-stack web development and responsive user interfaces
-- DevOps fundamentals, deployment automation and CI/CD
-- Practical software solutions for businesses
-- Continuous learning and maintainable project documentation
+A digital storefront for a bakery business, focused on presenting its brand and offerings online.
+
+[![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://pbbakehouse.com/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/pbbakehouse.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · Trion Code Solutions
+
+![Sector](https://img.shields.io/badge/Technology-164E63?style=flat-square)
+
+A technology services website designed to communicate digital solutions and establish a professional online presence.
+
+[![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://trioncodesolutions.tech/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/trioncodesolutions.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · MINISO Jayanagar
+
+![Sector](https://img.shields.io/badge/Retail-B91C1C?style=flat-square)
+
+A digital retail experience connecting customers with product discovery, store information and availability enquiries.
+
+[![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://minisojayanagar.netlify.app/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/minisojayanagar.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · AM Digital Prints
+
+![Sector](https://img.shields.io/badge/Printing_%26_Design-6D28D9?style=flat-square)
+
+A business website for digital printing services, designed to present the brand and its services to prospective customers.
+
+[![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://amdigitalprints.in/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/amdigitalprintss)
+
+</td>
+</tr>
+</table>
+
+<sub>PB Bakehouse and Trion Code Solutions source uploads are pending.</sub>
+
+## Development approach
+
+```text
+01  Discover   → Understand business needs and user journeys
+02  Design     → Plan responsive layouts and intuitive interfaces
+03  Develop    → Build maintainable frontend and application logic
+04  Validate   → Review functionality, usability and performance
+05  Deploy     → Publish and refine the digital experience
+```
+
+## Currently exploring
+
+- DevOps fundamentals and CI/CD workflows
+- Deployment automation and reliable delivery
+- Full-stack architecture and reusable components
+- Accessibility, performance and technical documentation
+
+## GitHub activity
+
+[View my contributions and repositories on GitHub](https://github.com/Tharun5652)
 
 ---
 
 <div align="center">
 
-**Design. Develop. Deploy. Improve.**
+### Let's build something meaningful.
 
-Open to learning, collaboration and developer opportunities.
+Open to developer opportunities, collaboration and continuous learning.
+
+[![GitHub](https://img.shields.io/badge/Connect_on_GitHub-0F172A?style=for-the-badge&logo=github)](https://github.com/Tharun5652)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:2563EB&height=90&section=footer" />
 
 </div>
