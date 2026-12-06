@@ -36,6 +36,9 @@ const developer = {
 
 ## Engineering toolkit
 
+**Core stack** — React · JavaScript · Node.js · HTML · CSS
+
+
 | Area | Technologies |
 | :--- | :--- |
 | Frontend | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8) |
@@ -45,7 +48,7 @@ const developer = {
 
 ## Selected projects
 
-A selection of websites I have developed across retail, food, printing and technology services.
+Four websites across four business sectors. Explore each live experience by selecting its artwork.
 
 <table>
 <tr>
@@ -53,11 +56,9 @@ A selection of websites I have developed across retail, food, printing and techn
 
 ### 01 · PB Bakehouse
 
-<img src="./assets/project-1.svg" width="100%" alt="Project 1 portfolio card" />
+<a href="https://pbbakehouse.com/"><img src="./assets/atelier-project-1.svg" width="100%" alt="Project 1 — open live website" /></a>
 
-![Sector](https://img.shields.io/badge/Food_%26_Beverage-92400E?style=flat-square)
-
-A digital storefront for a bakery business, focused on presenting its brand and offerings online.
+**Purpose:** Present the bakery brand and its offerings through a dedicated web experience.
 
 [![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://pbbakehouse.com/)
 [![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/pbbakehouse.com)
@@ -67,11 +68,9 @@ A digital storefront for a bakery business, focused on presenting its brand and 
 
 ### 02 · Trion Code Solutions
 
-<img src="./assets/project-2.svg" width="100%" alt="Project 2 portfolio card" />
+<a href="https://trioncodesolutions.tech/"><img src="./assets/atelier-project-2.svg" width="100%" alt="Project 2 — open live website" /></a>
 
-![Sector](https://img.shields.io/badge/Technology-164E63?style=flat-square)
-
-A technology services website designed to communicate digital solutions and establish a professional online presence.
+**Purpose:** Communicate technology services and digital solutions through a professional business website.
 
 [![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://trioncodesolutions.tech/)
 [![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/trioncodesolutions.com)
@@ -83,11 +82,9 @@ A technology services website designed to communicate digital solutions and esta
 
 ### 03 · MINISO Jayanagar
 
-<img src="./assets/project-3.svg" width="100%" alt="Project 3 portfolio card" />
+<a href="https://minisojayanagar.netlify.app/"><img src="./assets/atelier-project-3.svg" width="100%" alt="Project 3 — open live website" /></a>
 
-![Sector](https://img.shields.io/badge/Retail-B91C1C?style=flat-square)
-
-A digital retail experience connecting customers with product discovery, store information and availability enquiries.
+**Purpose:** Connect customers with retail product discovery and store information.
 
 [![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://minisojayanagar.netlify.app/)
 [![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/minisojayanagar.com)
@@ -97,11 +94,9 @@ A digital retail experience connecting customers with product discovery, store i
 
 ### 04 · AM Digital Prints
 
-<img src="./assets/project-4.svg" width="100%" alt="Project 4 portfolio card" />
+<a href="https://amdigitalprints.in/"><img src="./assets/atelier-project-4.svg" width="100%" alt="Project 4 — open live website" /></a>
 
-![Sector](https://img.shields.io/badge/Printing_%26_Design-6D28D9?style=flat-square)
-
-A business website for digital printing services, designed to present the brand and its services to prospective customers.
+**Purpose:** Present digital printing services and connect the business with prospective customers.
 
 [![Live website](https://img.shields.io/badge/Live_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://amdigitalprints.in/)
 [![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/amdigitalprintss)
@@ -164,6 +159,6 @@ Open to developer opportunities, collaboration and continuous learning.
 
 [![GitHub](https://img.shields.io/badge/Connect_on_GitHub-0F172A?style=for-the-badge&logo=github)](https://github.com/Tharun5652)
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:2563EB&height=90&section=footer" />
+<img width="100%" alt="Build with intent. Deliver with care." src="./assets/atelier-footer.svg" />
 
 </div>
