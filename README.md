@@ -136,6 +136,20 @@ A collaborative hackathon project designed to improve retail operations through 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 05 · RetailMind AI — Team GenXCoders
+
+<a href="https://genxcoders.netlify.app/"><img src="./assets/atelier-project-5.svg" width="50%" alt="Project 5 — open RetailMind AI" /></a>
+
+**Purpose:** AI-powered retail intelligence for demand forecasting, inventory management, smart replenishment and warehouse operations. Collaborative hackathon project.
+
+[![Live website](https://img.shields.io/badge/Live_Website-0D9488?style=flat-square&logo=netlify&logoColor=white)](https://genxcoders.netlify.app/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github)](https://github.com/Tharun5652/Genxcoders)
+
+</td>
+</tr>
 </table>
 
 <sub>PB Bakehouse and Trion Code Solutions source uploads are pending.</sub>
