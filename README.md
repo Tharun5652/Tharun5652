@@ -1,16 +1,17 @@
 <div align="center">
 
-<img width="100%" alt="Tharun S — Engineering Portfolio" src="./assets/signature-motion.svg" />
+<img src="./assets/command-hero.svg" width="100%" alt="Tharun S | Full-stack developer | Web engineering, AI-powered applications and DevOps" />
 
-**From concept to deployment — building digital experiences with purpose.**
+**Engineering digital experiences from first idea to live deployment.**
 
-<img alt="Full-stack development, web engineering and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Development;AI-Powered+Retail+Intelligence;Cloud+Deployment+%26+DevOps;Responsive+Web+Experiences" />
+<img alt="Full-stack development, AI-powered applications and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1800&amp;color=48F2C5&amp;center=true&amp;vCenter=true&amp;width=580&amp;lines=Building+with+purpose.;Designing+for+real+people.;Learning+to+ship+reliably." />
 
-![Location](https://img.shields.io/badge/Bengaluru-India-2563EB?style=flat-square)
-![Education](https://img.shields.io/badge/MCA-DevOps-0891B2?style=flat-square)
-![Degree](https://img.shields.io/badge/BCA-Graduate-475569?style=flat-square)
+![Location](https://img.shields.io/badge/BENGALURU-INDIA-0B1726?style=flat-square&logo=googlemaps&logoColor=48F2C5)
+![Education](https://img.shields.io/badge/MCA-DEVOPS-0B1726?style=flat-square&logoColor=48F2C5)
+![Degree](https://img.shields.io/badge/BCA-GRADUATE-0B1726?style=flat-square)
+![Portfolio](https://img.shields.io/badge/PORTFOLIO-5_PROJECTS-0B1726?style=flat-square&logo=github&logoColor=48F2C5)
 
-[About](#about-me) · [Engineering toolkit](#engineering-toolkit) · [Selected projects](#selected-projects) · [Development approach](#development-approach)
+[**About**](#about-me) · [**Tech stack**](#engineering-toolkit) · [**Featured build**](#selected-projects) · [**Business websites**](#business-websites) · [**Activity**](#github-activity)
 
 </div>
 
@@ -18,9 +19,15 @@
 
 ## About me
 
-> **My philosophy:** Great software should feel effortless to use and be thoughtful to build.
+<img src="./assets/command-terminal.svg" width="100%" alt="Developer terminal: full-stack developer, MCA in DevOps, five selected projects and one team hackathon" />
 
-I'm a full-stack developer and BCA graduate currently pursuing an MCA specialising in DevOps. My work spans responsive business websites, full-stack applications and data-driven retail solutions. As part of **Team GenXCoders**, I collaborated on **RetailMind AI**, a hackathon project combining demand forecasting, inventory intelligence and automated replenishment. I'm also part of **Trion Code Solutions**, our technology startup. I enjoy connecting thoughtful UI/UX with application logic, database-backed workflows and reliable cloud deployment.
+> **Build with purpose. Engineer with precision. Keep learning.**
+
+I'm **Tharun S**, a BCA graduate and full-stack developer pursuing an MCA specialising in DevOps. Based in Bengaluru, I build digital experiences that connect thoughtful interfaces with practical application logic, business needs and cloud deployment.
+
+My portfolio spans four business websites and **RetailMind AI**, a collaborative hackathon application built with Team GenXCoders for demand forecasting, inventory intelligence and smart replenishment. I'm also part of **Trion Code Solutions**, our technology startup.
+
+I approach every project with a focus on usability, maintainable code, and the discipline to move from concept to a deployed product.
 
 ```javascript
 const developer = {
@@ -36,6 +43,8 @@ const developer = {
 ```
 
 ## Engineering toolkit
+
+<sub>01 / CORE DEVELOPMENT · 02 / PROJECT EXPERIENCE · 03 / DELIVERY</sub>
 
 **Core stack** — React · JavaScript · Node.js · HTML · CSS
 
@@ -54,12 +63,14 @@ const developer = {
 
 ## Selected projects
 
-Five projects spanning business websites and AI-powered retail intelligence. Explore each live experience by selecting its artwork.
+<sub>PORTFOLIO INDEX / 05 PROJECTS / 01 COLLABORATIVE HACKATHON</sub>
 
-### Featured · 05 · RetailMind AI — Team GenXCoders
+Five projects spanning business websites and AI-powered retail intelligence. Select a project card to explore its live website.
+
+### Flagship build · RetailMind AI — Team GenXCoders
 
 <div align="center">
-<a href="https://genxcoders.netlify.app/"><img src="./assets/atelier-project-5.svg" width="85%" alt="RetailMind AI — open live application" /></a>
+<a href="https://genxcoders.netlify.app/"><img src="./assets/command-project-05.svg" width="75%" alt="RetailMind AI — open live application" /></a>
 </div>
 
 **Predict smarter. Stock smarter. Sell better.**
@@ -83,13 +94,15 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ### Business websites
 
+<sub>CLIENT / STARTUP / RETAIL / AI APPLICATION SHOWCASE</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 01 · PB Bakehouse
 
-<a href="https://pbbakehouse.com/"><img src="./assets/atelier-project-1.svg" width="100%" alt="Project 1 — open live website" /></a>
+<a href="https://pbbakehouse.com/"><img src="./assets/command-project-01.svg" width="100%" alt="Project 1 — open live website" /></a>
 
 **Purpose:** Present the bakery brand and its offerings through a dedicated web experience.
 
@@ -101,7 +114,7 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ### 02 · Trion Code Solutions
 
-<a href="https://trioncodesolutions.tech/"><img src="./assets/atelier-project-2.svg" width="100%" alt="Project 2 — open live website" /></a>
+<a href="https://trioncodesolutions.tech/"><img src="./assets/command-project-02.svg" width="100%" alt="Project 2 — open live website" /></a>
 
 **Purpose:** Communicate technology services and digital solutions through a professional business website.
 
@@ -115,7 +128,7 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ### 03 · MINISO Jayanagar
 
-<a href="https://minisojayanagar.netlify.app/"><img src="./assets/atelier-project-3.svg" width="100%" alt="Project 3 — open live website" /></a>
+<a href="https://minisojayanagar.netlify.app/"><img src="./assets/command-project-03.svg" width="100%" alt="Project 3 — open live website" /></a>
 
 **Purpose:** Connect customers with retail product discovery and store information.
 
@@ -127,7 +140,7 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ### 04 · AM Digital Prints
 
-<a href="https://amdigitalprints.in/"><img src="./assets/atelier-project-4.svg" width="100%" alt="Project 4 — open live website" /></a>
+<a href="https://amdigitalprints.in/"><img src="./assets/command-project-04.svg" width="100%" alt="Project 4 — open live website" /></a>
 
 **Purpose:** Present digital printing services and connect the business with prospective customers.
 
@@ -141,7 +154,7 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ### 05 · RetailMind AI — Team GenXCoders
 
-<a href="https://genxcoders.netlify.app/"><img src="./assets/atelier-project-5.svg" width="50%" alt="Project 5 — open RetailMind AI" /></a>
+<a href="https://genxcoders.netlify.app/"><img src="./assets/command-project-05.svg" width="50%" alt="Project 5 — open RetailMind AI" /></a>
 
 **Purpose:** AI-powered retail intelligence for demand forecasting, inventory management, smart replenishment and warehouse operations. Collaborative hackathon project.
 
@@ -156,7 +169,7 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ## Development approach
 
-<img src="./assets/lifecycle-motion.svg" width="100%" alt="Animated five-stage engineering lifecycle" />
+<img src="./assets/command-pipeline.svg" width="100%" alt="Discover, design, develop, validate and deploy — animated engineering pipeline" />
 
 ```text
 01  Discover   → Understand business needs and user journeys
@@ -177,21 +190,26 @@ A collaborative hackathon project designed to improve retail operations through 
 
 ## Currently exploring
 
-- DevOps fundamentals and CI/CD workflows
-- Deployment automation and reliable delivery
-- Full-stack architecture and reusable components
-- AI-powered demand forecasting, retail analytics and database-backed workflows
-- Accessibility, performance and technical documentation
+| Learning track | Focus |
+| :--- | :--- |
+| DevOps | CI/CD workflows, deployment automation and reliable delivery |
+| Software architecture | Full-stack architecture, reusable components and APIs |
+| AI applications | Demand forecasting, retail analytics and database-backed workflows |
+| Engineering quality | Accessibility, performance and technical documentation |
+
+<sub>Learning in public · building practical projects · refining with every iteration</sub>
 
 ## GitHub activity
 
+<sub>LIVE CONTRIBUTION SIGNAL / PUBLIC GITHUB ACTIVITY</sub>
+
 <div align="center">
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Tharun5652&amp;theme=transparent&amp;hide_border=true&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakLabel=38BDF8" />
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Tharun5652&amp;theme=transparent&amp;hide_border=true&amp;ring=48F2C5&amp;fire=48F2C5&amp;currStreakLabel=48F2C5" />
 </div>
 
 <div align="center">
 
-<a href="https://github.com/Tharun5652"><img alt="GitHub contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tharun5652&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=a5b4fc&amp;area=true&amp;hide_border=true" /></a>
+<a href="https://github.com/Tharun5652"><img alt="GitHub contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tharun5652&amp;bg_color=07111d&amp;color=b9cde0&amp;line=48f2c5&amp;point=88aaff&amp;area=true&amp;hide_border=true" /></a>
 
 [View native GitHub contributions and repositories](https://github.com/Tharun5652)
 
@@ -205,7 +223,11 @@ A collaborative hackathon project designed to improve retail operations through 
 
 Open to developer opportunities, hackathons, startup collaboration and continuous learning.
 
-[![GitHub](https://img.shields.io/badge/Connect_on_GitHub-0F172A?style=for-the-badge&logo=github)](https://github.com/Tharun5652)
+**Concept → Code → Cloud.**
+
+[![GitHub](https://img.shields.io/badge/Explore_GitHub-0B1726?style=for-the-badge&logo=github&logoColor=48F2C5)](https://github.com/Tharun5652?tab=repositories)
+[![Trion Code Solutions](https://img.shields.io/badge/Trion_Code_Solutions-0B1726?style=for-the-badge&logo=googlechrome&logoColor=88AAFF)](https://trioncodesolutions.tech/)
+[![RetailMind AI](https://img.shields.io/badge/RetailMind_AI-0B1726?style=for-the-badge&logo=netlify&logoColor=48F2C5)](https://genxcoders.netlify.app/)
 
 <img width="100%" alt="Build with intent. Deliver with care." src="./assets/atelier-footer.svg" />
 
