@@ -4,7 +4,7 @@
 
 **From concept to deployment — building digital experiences with purpose.**
 
-<img alt="Full-stack development, web engineering and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Responsive+Web+Experiences;DevOps+%26+Continuous+Learning" />
+<img alt="Full-stack development, web engineering and DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Development;AI-Powered+Retail+Intelligence;Cloud+Deployment+%26+DevOps;Responsive+Web+Experiences" />
 
 ![Location](https://img.shields.io/badge/Bengaluru-India-2563EB?style=flat-square)
 ![Education](https://img.shields.io/badge/MCA-DevOps-0891B2?style=flat-square)
@@ -20,7 +20,7 @@
 
 > **My philosophy:** Great software should feel effortless to use and be thoughtful to build.
 
-I'm a full-stack developer and BCA graduate currently pursuing an MCA specialising in DevOps. My work focuses on building responsive, accessible and visually refined websites that solve practical business problems. I enjoy connecting frontend design with application logic and learning how to deliver software reliably.
+I'm a full-stack developer and BCA graduate currently pursuing an MCA specialising in DevOps. My work spans responsive business websites, full-stack applications and data-driven retail solutions. As part of **Team GenXCoders**, I collaborated on **RetailMind AI**, a hackathon project combining demand forecasting, inventory intelligence and automated replenishment. I'm also part of **Trion Code Solutions**, our technology startup. I enjoy connecting thoughtful UI/UX with application logic, database-backed workflows and reliable cloud deployment.
 
 ```javascript
 const developer = {
@@ -29,7 +29,8 @@ const developer = {
   role: "Full-Stack Developer",
   education: ["BCA", "MCA — DevOps (pursuing)"],
   stack: ["React", "JavaScript", "HTML", "CSS", "Node.js"],
-  focus: ["Web Engineering", "UI/UX", "DevOps"],
+  focus: ["Web Engineering", "UI/UX", "DevOps", "AI-powered applications"],
+  projectExperience: ["TypeScript", "Python", "FastAPI", "Supabase", "PostgreSQL", "Vite"],
   mindset: "Build. Learn. Refine. Repeat."
 };
 ```
@@ -38,17 +39,49 @@ const developer = {
 
 **Core stack** — React · JavaScript · Node.js · HTML · CSS
 
+**Collaborative project stack** — TypeScript · Vite · Python · FastAPI · Supabase · PostgreSQL
+
 
 | Area | Technologies |
 | :--- | :--- |
 | Frontend | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8) |
 | Backend | ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs) |
+| Project frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript) ![Vite](https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite) |
+| Project backend | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi) |
+| Database & auth | ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql) |
 | Version control | ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github) |
 | Deployment | ![Netlify](https://img.shields.io/badge/Netlify-0F172A?style=flat-square&logo=netlify) ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel) |
 
 ## Selected projects
 
-Four websites across four business sectors. Explore each live experience by selecting its artwork.
+Five projects spanning business websites and AI-powered retail intelligence. Explore each live experience by selecting its artwork.
+
+### Featured · 05 · RetailMind AI — Team GenXCoders
+
+<div align="center">
+<a href="https://genxcoders.netlify.app/"><img src="./assets/atelier-project-5.svg" width="85%" alt="RetailMind AI — open live application" /></a>
+</div>
+
+**Predict smarter. Stock smarter. Sell better.**
+
+A collaborative hackathon project designed to improve retail operations through predictive demand analytics, inventory intelligence and smart replenishment.
+
+| Capability | Project scope |
+| :--- | :--- |
+| Forecasting | Demand prediction, explainability and stockout / overstock risk |
+| Retail operations | Inventory management, replenishment and purchase orders |
+| Administration | Role-based access, warehouse workflows and reporting |
+| Data workflows | Excel import / export and analytics dashboards |
+
+**Stack:** React · TypeScript · Vite · Python · FastAPI · Supabase · PostgreSQL · Netlify
+
+[![Live application](https://img.shields.io/badge/Live_Application-0D9488?style=for-the-badge&logo=netlify&logoColor=white)](https://genxcoders.netlify.app/)
+[![Repository](https://img.shields.io/badge/Repository-334155?style=for-the-badge&logo=github)](https://github.com/Tharun5652/Genxcoders)
+[![Documentation](https://img.shields.io/badge/Documentation-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/Tharun5652/Genxcoders/blob/main/README.md)
+
+---
+
+### Business websites
 
 <table>
 <tr>
@@ -133,6 +166,7 @@ Four websites across four business sectors. Explore each live experience by sele
 - DevOps fundamentals and CI/CD workflows
 - Deployment automation and reliable delivery
 - Full-stack architecture and reusable components
+- AI-powered demand forecasting, retail analytics and database-backed workflows
 - Accessibility, performance and technical documentation
 
 ## GitHub activity
@@ -155,7 +189,7 @@ Four websites across four business sectors. Explore each live experience by sele
 
 ### Let's build something meaningful.
 
-Open to developer opportunities, collaboration and continuous learning.
+Open to developer opportunities, hackathons, startup collaboration and continuous learning.
 
 [![GitHub](https://img.shields.io/badge/Connect_on_GitHub-0F172A?style=for-the-badge&logo=github)](https://github.com/Tharun5652)
 
